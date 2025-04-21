@@ -1,1 +1,1 @@
-Welcome to the pschu wiki!
+Bienvenido a la infraestructura ZeroC2
